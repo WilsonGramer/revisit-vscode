@@ -1,0 +1,32 @@
+{
+    "name": "revisit-vscode",
+    "displayName": "ReVISit",
+    "private": true,
+    "version": "0.0.0",
+    "type": "commonjs",
+    "engines": {
+        "vscode": "^1.125.0"
+    },
+    "main": "dist/extension.js",
+    "scripts": {
+        "build": "node build.mjs",
+        "install-extension": "npm run build && npx @vscode/vsce package --allow-missing-repository && code --install-extension revisit-vscode-0.0.0.vsix",
+        "format": "prettier --write ."
+    },
+    "activationEvents": [
+        "workspaceContains:public/*/config.json"
+    ],
+    "dependencies": {
+        "json-source-map": "^0.6.1",
+        "vite": "^8.1.0",
+        "vite-node": "^6.0.0"
+    },
+    "devDependencies": {
+        "@types/json-source-map": "^0.6.0",
+        "@types/node": "^26.0.1",
+        "@types/vscode": "^1.125.0",
+        "@vscode/vsce": "^3.9.2",
+        "esbuild": "^0.28.1",
+        "prettier": "^3.8.5"
+    }
+}
