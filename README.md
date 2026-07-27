@@ -4,14 +4,22 @@ This extension displays [ReVISit](https://revisit.dev/) parser warnings and erro
 
 ## Installation
 
+Run the following command:
+
 ```console
-$ npm install
-$ npm run install-extension
+curl -fsSL https://raw.githubusercontent.com/WilsonGramer/revisit-vscode/refs/heads/main/install.sh | bash
 ```
 
 Then restart VS Code.
 
 The extension will activate in workspaces containing a `package.json` file whose `name` field is set to `revisit`.
+
+## Local installation
+
+```console
+npm install
+npm run install-extension
+```
 
 ## How it works
 
